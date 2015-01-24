@@ -1,0 +1,1 @@
+This pages gathers latest benchmarks of jnumbers methods compared to standard JDK equivalent ones:
